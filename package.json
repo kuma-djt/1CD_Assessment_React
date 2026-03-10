@@ -1,0 +1,51 @@
+{
+  "name": "div-assessment-dashboard",
+  "version": "0.1.0",
+  "description": "1CD Division Assessment Dashboard — Foundry/MSS React application for CoS running estimate visualization",
+  "private": true,
+  "main": "src/DivAssessmentDashboard.jsx",
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-scripts": "5.0.1"
+  },
+  "optionalDependencies": {
+    "@osdk/client": "^2.0.0",
+    "@osdk/foundry": "^2.0.0"
+  },
+  "devDependencies": {
+    "@osdk/cli": "^2.0.0"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version"
+    ]
+  },
+  "foundry": {
+    "namespace": "div-assessment",
+    "objectTypePrefix": "div-assessment-",
+    "ontologyObjectTypes": [
+      "div-assessment-overall-assessment",
+      "div-assessment-risk",
+      "div-assessment-opportunity",
+      "div-assessment-recommendation",
+      "div-assessment-transition-criterion",
+      "div-assessment-unit-status",
+      "div-assessment-wff-estimate",
+      "div-assessment-sync-entry",
+      "div-assessment-narrative"
+    ]
+  }
+}
